@@ -11,9 +11,7 @@ reťazec alebo PNG v jednom zo štyroch vizuálnych štýlov.
 ## Požiadavky
 
 - PHP 8.1+
-- `xz` nainštalovaný na serveri (`apt install xz-utils` / `yum install xz` / `brew install xz`)
 - PHP rozšírenia `gd` (s podporou PNG; pre rámované štýly aj FreeType) a `ctype`
-- dostupná funkcia `proc_open` na spustenie kompresie cez `xz`
 - Composer na inštaláciu PHP závislostí
 
 QR obrázky renderuje `bacon/bacon-qr-code` (`^3.0`), ktorý Composer nainštaluje
